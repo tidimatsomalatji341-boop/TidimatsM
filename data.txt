@@ -1,1 +1,2 @@
 Hello World!
+I have completed the Git exercise successfully
